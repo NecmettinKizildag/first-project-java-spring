@@ -1,6 +1,3 @@
-README.md
-MD
-now
 # First Project Java Spring
  
 A simple Spring Boot web application created for the Vistula University course. It shows a basic REST-style endpoint and a Thymeleaf page rendered on the server.
